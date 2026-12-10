@@ -71,6 +71,22 @@ Additional findings include:
 - Average inflation peaked in 2022 within the selected analysis period.
 - Interest rates subsequently increased while inflation moderated.
 
+### Statistical Correlation Analysis
+
+A Pearson correlation analysis was conducted using 320 valid monthly observations between January 2000 and October 2026.
+
+| Statistical Measure | Result |
+|---|---:|
+| Valid monthly observations | 320 |
+| Average inflation rate | 2.60% |
+| Average federal funds rate | 2.05% |
+| Average rate-inflation spread (approximate) | -0.55 percentage points |
+| Pearson correlation coefficient | 0.3305 |
+
+The results indicate a weak positive linear relationship between inflation and the effective federal funds rate. Although the two economic indicators tended to move in the same direction, the relatively weak correlation suggests that their relationship is more complex than a simple contemporaneous association.
+
+The analysis does not account for monetary policy transmission lags, additional macroeconomic variables, or structural changes across different economic periods. Therefore, the results should not be interpreted as evidence of causation.
+
 ## Data Visualizations
 
 ### Historical Inflation and Interest Rate Trends
